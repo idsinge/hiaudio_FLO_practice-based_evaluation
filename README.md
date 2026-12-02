@@ -48,7 +48,7 @@ The response data is **pseudonymised rather than anonymised**: each row is one r
 
 ## Positionality
 
-The participant questionnaire was designed collaboratively by Nela Brown, FLO Lab director, and [José M. Gil Panal](https://github.com/gilpanal), lead software engineer of the [Hi-AUDiO project](https://hi-audio.imt.fr/), who also co-authored the survey analysis. Two aspects of that arrangement are disclosed here for transparency.
+The participant questionnaire was designed collaboratively by Nela Brown, FLO Lab director, and [José M. Gil Panal](https://github.com/gilpanal), lead software engineer of the [Hi-Audio platfrom](https://hiaudio.fr/), who also co-authored the survey analysis. Two aspects of that arrangement are disclosed here for transparency.
 
 First, Nela Brown, who wrote the memo, also completed the questionnaire as one of the nine respondents (participant P09 in the published response data). Her response is retained in the dataset rather than excluded, consistent with the practice-based, practitioner-embedded nature of this evaluation (Brannick & Coghlan, 2007; Berger, 2015), and the analysis reports every rating both with and without it. One consequence of this disclosed dual role: her name appears once in the response data itself, in a track filename she references in her own answer — left unredacted, since she is the memo's named author.
 
